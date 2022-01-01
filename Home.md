@@ -7,15 +7,15 @@
 Documentation for RotorHazard may be found at [README.md](doc/README.md)
 
 Installation / Upgrade Notes
-To install RotorHazard on a new system, see the instructions in (doc/Software Setup.md)
+To install RotorHazard on a new system, see the instructions in [Software Setup.md](doc/Software Setup.md)
 
 Use the commands below to update an existing RotorHazard installation to this version. (Before updating, any currently-running RotorHazard server should be stopped.)
 
 cd ~
-wget https://codeload.github.com/RotorHazard/RotorHazard/zip/3.1.1 -O temp.zip
+wget https://codeload.github.com/Pulquero/RotorHazard/zip/BetaHazard -O temp.zip
 unzip temp.zip
 mv RotorHazard RotorHazard.old
-mv RotorHazard-3.1.1 RotorHazard
+mv RotorHazard-BetaHazard RotorHazard
 rm temp.zip
 cp RotorHazard.old/src/server/config.json RotorHazard/src/server/
 cp RotorHazard.old/src/server/database.db RotorHazard/src/server/
@@ -23,12 +23,15 @@ The previous installation ends up in the 'RotorHazard.old' directory, which may 
 
 The minimum version of Python supported is 3.5. If your Python is older than this, you should upgrade using the steps in the Software Setup document under "5. Install Python."
 
+Run the install.sh script (designed for Raspberry Pi Raspbian)
+
 The RotorHazard server dependencies should also be updated (be patient, this command may take a few minutes):
 
-cd ~/RotorHazard/src/server
+cd ~/RotorHazard/src/
 sudo pip install --upgrade --no-cache-dir -r requirements.txt
+(Note: if using non-Pi server, then use this command instead sudo pip install --upgrade --no-cache-dir -r reqsNonPi.txt
 RotorHazard Node Code
-No updates to the node code have been made since RotorHazard version 3.0.0 (the node-code version is 1.1.4).
+Upgrade Node code as necessary (see the /src/node folder)
 
 Issues
 If you encounter a bug, please report it using the Issues page on GitHub. When reporting issues, using the "Download Logs" button and including the generated '.zip' file is highly recommended (see below).
