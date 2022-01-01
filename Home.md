@@ -2,6 +2,38 @@
 
 # Resources
 
+## Quick start
+
+To install/upgrade:
+```
+./install.sh
+```
+(Can take a long time if your system is out-of-date).
+
+To run the server:
+```
+cd src
+python3 -m server.server
+```
+
+To run the scanner tool:
+```
+cd src
+python3 -m tools.scanner COM3
+```
+
+To run the RSSI dump tool:
+```
+cd src
+python3 -m tools.rssi_dump COM3 5890
+```
+
+To run the tests:
+```
+cd src
+python3 -m unittest discover
+```
+
 ## Documentation
 
 Documentation for RotorHazard may be found here (as well as at [README.md](doc/README.md) )
