@@ -4,7 +4,7 @@
 
 ## Documentation
 
-Documentation for RotorHazard may be found at (doc/README.md)
+Documentation for RotorHazard may be found at [README.md](doc/README.md)
 
 Installation / Upgrade Notes
 To install RotorHazard on a new system, see the instructions in (doc/Software Setup.md)
