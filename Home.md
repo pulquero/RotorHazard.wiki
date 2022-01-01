@@ -1,4 +1,3 @@
-![RotorHazard Logo](../blob/BetaHazard/src/server/static/image/RotorHazard%20Logo.svg)
 ![RotorHazard Logo](/pulquero/RotorHazard/blob/BetaHazard/src/server/static/image/RotorHazard%20Logo.svg)
 
 # Resources
@@ -37,10 +36,10 @@ python3 -m unittest discover
 
 ## Documentation
 
-Documentation for RotorHazard may be found here (as well as at [README.md](doc/README.md) )
+Documentation for RotorHazard may be found here (as well as at [README.md](/pulquero/RotorHazard/blob/BetaHazard/doc/README.md) )
 
 Installation / Upgrade Notes
-To install RotorHazard on a new system, see the instructions in [Software Setup.md](doc/Software Setup.md)
+To install RotorHazard on a new system, see the instructions in [Software Setup.md](/pulquero/RotorHazard/blob/BetaHazard/doc/Software Setup.md)
 
 Use the commands below to update an existing RotorHazard installation to this version. (Before updating, any currently-running RotorHazard server should be stopped.)
 
@@ -75,14 +74,14 @@ The Server Log may be displayed via the "View Server Log" item in the drop-down 
 
 For instructions on how to build and operate the current version of RotorHazard, follow the [Documentation] in this Wiki
 
-See the [RotorHazard Build Resources](resources/README.md) page for information on race-timer circuit boards and 3D-printable cases.
+See the [RotorHazard Build Resources](resources) page for information on race-timer circuit boards and 3D-printable cases.
 
-An easy-to-build single-node version of RotorHazard may also be constructed; see [doc/USB Nodes.md](doc/USB%20Nodes.md) for more info.
+An easy-to-build single-node version of RotorHazard may also be constructed; see [doc/USB Nodes.md](/pulquero/RotorHazard/blob/BetaHazard/doc/USB%20Nodes.md) for more info.
 
 **Note:** The 'main' branch in the GitHub repository will usually contain the latest development code, which may not be stable.
 
 ## Migrating from Delta5
-RotorHazard is compatible with the hardware specifications of the [Delta5 Race Timer](https://github.com/scottgchin/delta5_race_timer). Install the software on  existing hardware per the [setup instructions](doc/Software%20Setup.md), ensuring that you complete a [re-flash of the Arduinos](doc/Software%20Setup.md#rotorhazard-node-code).
+RotorHazard is compatible with the hardware specifications of the [Delta5 Race Timer](https://github.com/scottgchin/delta5_race_timer). Install the software on  existing hardware per the [setup instructions](doc/Software%20Setup.md), ensuring that you complete a [re-flash of the Arduinos](/pulquero/RotorHazard/blob/BetaHazard/doc/Software%20Setup.md#rotorhazard-node-code).
 
 ## Installation and Setup Tool (RH-OTA)
 Paweł Fabiszewski developed a tool that can install or upgrade the server, flash the proper code to the nodes, and even help with network and Raspberry Pi setup tasks. Some wiring is required for node flashing.<br />
