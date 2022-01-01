@@ -1,4 +1,4 @@
-![RotorHazard Logo](src/server/static/image/RotorHazard%20Logo.svg)
+![RotorHazard Logo](../src/server/static/image/RotorHazard%20Logo.svg)
 
 # Resources
 
