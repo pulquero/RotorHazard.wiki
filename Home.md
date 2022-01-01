@@ -4,7 +4,7 @@
 
 ## Documentation
 
-Documentation for RotorHazard may be found at [README.md](doc/README.md)
+Documentation for RotorHazard may be found here (as well as at [README.md](doc/README.md) )
 
 Installation / Upgrade Notes
 To install RotorHazard on a new system, see the instructions in [Software Setup.md](doc/Software Setup.md)
@@ -17,28 +17,30 @@ unzip temp.zip
 mv RotorHazard RotorHazard.old
 mv RotorHazard-BetaHazard RotorHazard
 rm temp.zip
-cp RotorHazard.old/src/server/config.json RotorHazard/src/server/
-cp RotorHazard.old/src/server/database.db RotorHazard/src/server/
+cp RotorHazard.old/src/config.json RotorHazard/src/
+cp RotorHazard.old/src/database.db RotorHazard/src/
 The previous installation ends up in the 'RotorHazard.old' directory, which may be deleted or moved.
 
 The minimum version of Python supported is 3.5. If your Python is older than this, you should upgrade using the steps in the Software Setup document under "5. Install Python."
 
-Run the install.sh script (designed for Raspberry Pi Raspbian)
-
 The RotorHazard server dependencies should also be updated (be patient, this command may take a few minutes):
+
+Run the install.sh script in src folder (designed for Raspberry Pi Raspbian)
 
 cd ~/RotorHazard/src/
 sudo pip install --upgrade --no-cache-dir -r requirements.txt
-(Note: if using non-Pi server, then use this command instead sudo pip install --upgrade --no-cache-dir -r reqsNonPi.txt
-RotorHazard Node Code
-Upgrade Node code as necessary (see the /src/node folder)
+(Note: if using non-Pi server, then use this command instead 
+       sudo pip install --upgrade --no-cache-dir -r reqsNonPi.txt)
+
+#RotorHazard Node Code
+Upgrade Node code as necessary (see the /src/node folder). You need an IDE software like Arduino IDE or PlatformIO to compile and upload the firmware. At present, RH-OTA doesn't work with this Pulquero fork.
 
 Issues
 If you encounter a bug, please report it using the Issues page on GitHub. When reporting issues, using the "Download Logs" button and including the generated '.zip' file is highly recommended (see below).
 
 The Server Log may be displayed via the "View Server Log" item in the drop-down menu. Clicking on the "Select Text" button will select all the displayed log text, which may then be copied and pasted. Clicking on the "Download Logs" button will create and download a '.zip' archive file containing all available log files and the current configuration and database files.
 
-For instructions on how to build and operate the current version of RotorHazard, follow the [Documentation](https://github.com/RotorHazard/RotorHazard/releases/latest#documentation) link on the [lastest-release page](https://github.com/RotorHazard/RotorHazard/releases/latest).
+For instructions on how to build and operate the current version of RotorHazard, follow the [Documentation] in this Wiki
 
 See the [RotorHazard Build Resources](resources/README.md) page for information on race-timer circuit boards and 3D-printable cases.
 
