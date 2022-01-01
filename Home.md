@@ -1,4 +1,5 @@
 ![RotorHazard Logo](../blob/BetaHazard/src/server/static/image/RotorHazard%20Logo.svg)
+![RotorHazard Logo](/pulquero/RotorHazard/blob/BetaHazard/src/server/static/image/RotorHazard%20Logo.svg)
 
 # Resources
 
