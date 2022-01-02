@@ -39,7 +39,7 @@ python3 -m unittest discover
 Documentation for RotorHazard may be found here (as well as at [README.md](/pulquero/RotorHazard/blob/BetaHazard/doc/README.md) )
 
 Installation / Upgrade Notes
-To install RotorHazard on a new system, see the instructions in [Software Setup.md](/pulquero/RotorHazard/blob/BetaHazard/doc/Software Setup.md)
+To install RotorHazard on a new system, see the instructions in [Software Setup.md](/pulquero/RotorHazard/blob/BetaHazard/doc/Software%20Setup.md)
 
 Use the commands below to update an existing RotorHazard installation to this version. (Before updating, any currently-running RotorHazard server should be stopped.)
 
