@@ -74,7 +74,7 @@ The Server Log may be displayed via the "View Server Log" item in the drop-down 
 
 For instructions on how to build and operate the current version of RotorHazard, follow the [Documentation] in this Wiki
 
-See the [RotorHazard Build Resources](resources) page for information on race-timer circuit boards and 3D-printable cases.
+See the [RotorHazard Build Resources](/pulquero/RotorHazard/blob/BetaHazard/resources) page for information on race-timer circuit boards and 3D-printable cases.
 
 An easy-to-build single-node version of RotorHazard may also be constructed; see [doc/USB Nodes.md](/pulquero/RotorHazard/blob/BetaHazard/doc/USB%20Nodes.md) for more info.
 
