@@ -130,6 +130,8 @@ Paweł Fabiszewski developed a tool that can install or upgrade the server, flas
 [Project GitHub Repository](https://github.com/szafranski/RH-ota)
 
 ## Construction, Installation and Basic Usage Tutorial
+*** NOTE: At present the pre-built SD-card image does not contain this version of RotorHazard, but the image can be used and then upgraded afterwards (see Upgrade Notes above) ***
+
 Dean Fourie covers hardware purchasing, PCB population, and software setup in this very detailed multi-page article. Dean also mantains pre-built SD-card image files for the latest stable and beta releases and makes them available for download.<br />
 [https://deanfourie.me/delta5-lap-timer/](https://deanfourie.me/delta5-lap-timer/)
 
