@@ -54,6 +54,18 @@ RotorHazard provides several PCB designs which users can get printed (eg by JCL-
 
 ## What other optional Hardware can RotorHazard use ?
 
+## What RF Shielding is necessary for the Nodes ?
+
+The RotorHazard node VRXs have no antennas connected, which means they will pick up RF transmissions from all directions. For this reason, careful consideration is need for RF shielding of the nodes and positioning of the Node Box/Boxes.
+
+The aim of RF shielding is to exclude unwanted RF transmissions, for example from quads flying around the course, apart from when the quads fly through the timer gate itself.
+
+There are numerous options for RF shielding. An open metal box or canister (eg a Paint Can) works well. 
+
+Also, the Node Box/Boxes can be lined with metal foil on all sides apart from the VRX opening. Sticky-backed Copper foil or Aluminum Foil can be used for the lining.
+
+Designs for Horn-shaped housings are also possible, also lined with metal foil.
+
 
 # Resources
 
