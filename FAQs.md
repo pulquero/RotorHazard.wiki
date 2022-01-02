@@ -20,17 +20,27 @@ There are many Hardware options within RotorHazard for collecting the race times
 
 ## What Hardware can RotorHazard use - Nodes and Node Manager ?
 
-The RotorHazard node hardware uses RX5808 type receiver modules (nodes) to trigger lap times. The nodes detect the 5.8GHz RF transmission signal strength levels from each drone. The RX5808 Video Receiver modules (VRXs) provide the system with a stream of RSSI numbers. The hardware also includes a node-manager (eg an MPU board) to collect and timestamp the RSSI levels from the nodes and detect the RF signal peaks, which indicate actual drone passes. 
+The RotorHazard node hardware uses RX5808 type receiver modules (nodes) to trigger lap times. The nodes detect the 5.8GHz RF transmission signal strength levels from each drone. The RX5808 Video Receiver modules (VRXs) provide the system with a stream of RSSI numbers. 
 
-Physically, users can choose from a variety of low-cost MPU boards which can be used as node-managers. The node-managers can be Arduino boards, such as Nano 328 boards, STM32 boards (such as Blue Bill), ESP32/8266/M5Stack boards and the like. Equally, RotorHazard has interfaces for hardware from other similar systems, including ImmersionRC's LapRF and Puck, Chorus32 and Delta5. Also, the RotorHazard server itself has the ability to provide Software-based nodes, for example for testing purposes.
+RotorHazard supports multiple nodes (currently up to 16).
 
-Node managers can control several nodes at once, or just one node at a time. Moreover, node managers can get a single node to be switched between frequencies rapidly, thus providing the ability to time several quads with a single node (acting as multi-nodes). 
+The hardware then includes a node-manager (eg an MPU board) to collect and timestamp the RSSI levels from the nodes and identify the signal peaks, which indicate actual drone passes. Various sophisticated techniques are used to identify peaks, including Topological Data Analysis (Persistent Homology), Filters etc. The system provides options for Auto-Calibration, Self-Calibration and Manual Calibration, user-selectable from the Server Interface / Webpage.
 
-The interface between the nodes (VRXs) and the node-manager is hard-wired. RotorHazard provides several PCB designs which users can get printed (eg JCLPCB, PCBWay etc) for themselves, or purchased ready-printed (eg on eBay). 
+For the Hardware, users can choose from a variety of low-cost MPU boards as node-managers. The node-managers can be Arduino boards, such as Nano 328 boards, STM32 boards (such as Blue Bill), ESP32/8266/M5Stack boards and the like. Equally, RotorHazard has interfaces for node hardware from other similar systems, including ImmersionRC's LapRF and Puck, Chorus32 and Delta5. Also, the RotorHazard server itself has the ability to provide Software-based nodes, for example for testing purposes.
 
-Each node listens on a specified frequency and communicates times to a central server (usually a Raspberry pi). The server's front-end interface, which any device on the same network can connect to via web browser, offers race organizer management and pilot/spectator information. RotorHazard supports up to multiple nodes (currently up to 16).
+Some node manager boards (such as STM32 Blue Bill and ESP32) can control several nodes at once, or just one node at a time (eg Arduino Nano 328). Moreover, node managers can get a single node to switch between frequencies rapidly, thus providing the ability to time several quads with a single node.
+
+Physically, the interface between the nodes (VRXs) and the node-manager (MPU board) is hard-wired (see PCB Options below). 
+
+The node manager (MPU board) listens on a specified frequency on the nodes (VRXs) and communicates times to a central RotorHazard server (usually a Raspberry pi). The RotorHazard server's front-end interface, which any device on the same network can connect to via web browser, offers race organizer management and pilot/spectator information. 
 
 There are various options for interfacing the node-manager with the RotorHazard server and ancillary Hardware (LEDs, Audio etc), such as I2C, Serial Bus, USB, Ethernet, Bluetooth etc.
+
+## PCB options - what option are available for the nodes and node manager in RotorHazard ?
+RotorHazard provides several PCB designs which users can get printed (eg by JCL-PCB, PCBWay etc), or purchase ready-printed (eg on eBay). Currently, the list includes:
+- 4-way Arduino Nano & Raspberry Pi (two combined make a 8-node system)
+- 6-way STM32
+- 4-way STM32 (two combined make a 8-node system)
 
 ## What is the Node Manager firmware for RotorHazard ?
 
