@@ -12,11 +12,17 @@ RotorHazard is a non-commercial open-source project, devised and written by volu
 
 The RotorHazard system comprises of **Nodes** (which detect the RF signals), **Node-Managers** (which collect and time the data), the **RotorHazard Server** (software to manage the entire system and provide an easy-to-use web-based user interface), as well as various **optional components** such LED boards, Audio etc.
 
+There are many possible Hardware configurations within RotorHazard for collecting the race times, but all are based on "nodes" that detect the passing of the transmitted video signals from each FPV racing drone. The advantage of this approach is that, apart from the FPV Video Transmitter, no additional hardware is required on the drone itself. 
+
+The nodes detect the RF signal strength of the passing drones and the node-manager collects and timestamps the information, to be used by the RotorHazard server.
+
+The RotorHazard server is a Python-based software suite, that manages the whole system and provides information for race directors, pilots and spectators alike through a unique and user-friendly web-based user interface.
+
 RotorHazard can be equally suited to single user practice sessions, small group races and large organised events. 
 
-In its simplest form, a single node can be connected via USB or WiFi to the RotorHazard Web-based server that runs on any device that can run Python code, such as a Raspberry Pi or a Laptop (Windows, Apple OS and Linux are all supported), where users can get an audio call out of times or view the results on any web browser (eg smartphone). Equally, RotorHazard can handle highly complex hardware setups, involving a start/finish timer, numerous split timers (eg on each gate), LED panels, Audio out, WiFi and 4G/5G routers etc etc. Interfaces and Plugins can be developed, for example for Drop gates and similar starting gate latches, or for Video Streams / OBS.
+In its simplest form, a single node can be connected via USB or WiFi to a RotorHazard server that runs on any device that can run Python code, such as a Raspberry Pi or a Laptop (Windows, Apple OS and Linux are all supported), where users can get an audio call out of times or view the results on any web browser (eg smartphone). Equally, RotorHazard can handle highly complex hardware setups, involving a start/finish timer, numerous split timers (eg on each gate), mirror servers, LED panels, Audio out, WiFi and 4G/5G routers etc etc. 
 
-There are many Hardware options within RotorHazard for collecting the race times, but all are based on "nodes" that detect the passing of the transmitted video signals from each FPV racing drone. The advantage of this approach is that, apart from the FPV Video Transmitter, no additional hardware is required on the drone itself. 
+Interfaces and Plugins can be developed, for example for Drop gates and similar starting gate latches, or for Video Streams / OBS.
 
 ## What Hardware can RotorHazard use - Nodes and Node Manager ?
 
