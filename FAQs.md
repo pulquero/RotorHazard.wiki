@@ -8,13 +8,19 @@ Open-source FPV drone race timing software and hardware design, which provides a
 
 RotorHazard is a non-commercial open-source project, devised and written by volunteers. The project is listed on Gihub, which provides users with Hardware designs, PCB layouts and Software for FPV Drone Racing and Race Management.  
 
-The RotorHazard system comprises of Nodes (which detect the RF signals), Node-Managers (which collect and time the data), the RotorHazard Server (software to manage the entire system and provide an easy-to-use web-based user interface), as well as various option components such LED boards, Audio etc.
+## What is in the RotorHazard system ?
+
+The RotorHazard system comprises of **Nodes** (which detect the RF signals), **Node-Managers** (which collect and time the data), the **RotorHazard Server** (software to manage the entire system and provide an easy-to-use web-based user interface), as well as various **optional components** such LED boards, Audio etc.
 
 RotorHazard can be equally suited to single user practice sessions, small group races and large organised events. 
 
 In its simplest form, a single node can be connected via USB or WiFi to the RotorHazard Web-based server that runs on any device that can run Python code, such as a Raspberry Pi or a Laptop (Windows, Apple OS and Linux are all supported), where users can get an audio call out of times or view the results on any web browser (eg smartphone). Equally, RotorHazard can handle highly complex hardware setups, involving a start/finish timer, numerous split timers (eg on each gate), LED panels, Audio out, WiFi and 4G/5G routers etc etc. Interfaces and Plugins can be developed, for example for Drop gates and similar starting gate latches, or for Video Streams / OBS.
 
 There are many Hardware options within RotorHazard for collecting the race times, but all are based on "nodes" that detect the passing of the transmitted video signals from each FPV racing drone. The advantage of this approach is that, apart from the FPV Video Transmitter, no additional hardware is required on the drone itself. 
+
+## What Hardware can RotorHazard use ?
+
+## Nodes and Node Manager
 
 The RotorHazard node hardware uses RX5808 type receiver modules (nodes) to trigger lap times. The nodes detect the 5.8GHz RF transmission signal strength levels from each drone. The RX5808 Video Receiver modules (VRXs) provide the system with a stream of RSSI numbers. The hardware also includes a node-manager (eg an MPU board) to collect and timestamp the RSSI levels from the nodes and detect the RF signal peaks, which indicate actual drone passes. 
 
@@ -26,9 +32,13 @@ The interface between the nodes (VRXs) and the node-manager is hard-wired. Rotor
 
 Each node listens on a specified frequency and communicates times to a central server (usually a Raspberry pi). The server's front-end interface, which any device on the same network can connect to via web browser, offers race organizer management and pilot/spectator information. RotorHazard supports up to multiple nodes (currently up to 16).
 
-There are various options for interfacing the node-manager with the RotorHazard server, such as I2C, Serial Bus, USB, Ethernet etc.
+There are various options for interfacing the node-manager with the RotorHazard server and ancillary Hardware (LEDs, Audio etc), such as I2C, Serial Bus, USB, Ethernet, Bluetooth etc.
 
+## What is the Node Manager firmware for RotorHazard ?
 
+## What is the RotorHazard Server Software ?
+
+## What other optional Hardware can RotorHazard use ?
 
 
 # Resources
