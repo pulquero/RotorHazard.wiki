@@ -18,9 +18,7 @@ In its simplest form, a single node can be connected via USB or WiFi to the Roto
 
 There are many Hardware options within RotorHazard for collecting the race times, but all are based on "nodes" that detect the passing of the transmitted video signals from each FPV racing drone. The advantage of this approach is that, apart from the FPV Video Transmitter, no additional hardware is required on the drone itself. 
 
-## What Hardware can RotorHazard use ?
-
-## Nodes and Node Manager
+## What Hardware can RotorHazard use - Nodes and Node Manager ?
 
 The RotorHazard node hardware uses RX5808 type receiver modules (nodes) to trigger lap times. The nodes detect the 5.8GHz RF transmission signal strength levels from each drone. The RX5808 Video Receiver modules (VRXs) provide the system with a stream of RSSI numbers. The hardware also includes a node-manager (eg an MPU board) to collect and timestamp the RSSI levels from the nodes and detect the RF signal peaks, which indicate actual drone passes. 
 
