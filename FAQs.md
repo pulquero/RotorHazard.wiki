@@ -6,7 +6,7 @@
 
 RotorHazard is an open-source FPV drone race timing software and hardware project, which provides a multi-node radio frequency race timing system for FPV drone racing with event management as well as many other facilities.
 
-RotorHazard is a non-commercial open-source project, devised and written by volunteers. The project is listed on Github, where users can access Hardware designs, PCB layouts and Software for FPV Drone Racing and Race Management and more.  
+RotorHazard is a non-commercial open-source project, devised and written by volunteers. The project is listed on Github, where users can access Hardware designs, PCB layouts and comprehensive Software for FPV Drone Racing and Race Management and more.  
 
 ## What is in the RotorHazard system ?
 
@@ -16,11 +16,11 @@ There are many possible Hardware configurations within RotorHazard for collectin
 
 The nodes detect the RF signal strength of the passing drones and the node-manager collects and timestamps the information, to be used by the RotorHazard server.
 
-The RotorHazard server is a Python-based software suite, that manages the whole system and provides information for race directors, pilots and spectators alike through a unique and user-friendly web-based user interface.
+The RotorHazard server is a Python-based software suite, that manages the whole system and provides information for race directors, pilots and spectators alike through a unique and user-friendly web-based user interface. The system can incorporate one Server or more, with secondary servers acting as mirrors.
 
-RotorHazard can be equally suited to single user practice sessions, small group races and large organised events. 
+RotorHazard can be equally suited to single-user practice sessions, small group races and large organised race events. 
 
-In its simplest form, a single node can be connected via USB or WiFi to a RotorHazard server that runs on any device that can run Python code, such as a Raspberry Pi or a Laptop (Windows, Apple OS and Linux are all supported), where users can get an audio call out of times or view the results on any web browser (eg smartphone). Equally, RotorHazard can handle highly complex hardware setups, involving a start/finish timer, numerous split timers (eg on each gate), mirror servers, LED panels, Audio out, WiFi and 4G/5G routers etc etc. 
+In its simplest form, a single node can be connected via USB or WiFi to a RotorHazard server that runs on any device that can run Python code, such as a Raspberry Pi or a Laptop (Windows, Apple OS and Linux are all supported), where users can get an audio call out of times or view the results on any web browser (eg smartphone). Equally, RotorHazard can handle highly complex hardware setups, involving a start/finish timer, numerous split timers (eg on each gate), a central server and several mirror servers, LED panels, Audio out, WiFi and 4G/5G routers etc etc. 
 
 Interfaces and Plugins can be developed, for example for Drop gates and similar starting gate latches, or for Video Streams / OBS.
 
@@ -50,9 +50,17 @@ RotorHazard provides several PCB designs which users can get printed (eg by JCL-
 
 ## What is the Node Manager firmware for RotorHazard ?
 
-## What is the RotorHazard Server Software ?
+## What is the RotorHazard Server ?
+
+The RotorHazard server runs on Python code. Any computer that can run Python with the libraries and dependencies will work. The most popular configuration is for the RotorHazard server to run on a Raspberry Pi 3, although Pi 4 and Pi Zeros are acceptable as server host devices. Equally, the RotorHazard server code can run on a Laptop/Desktop, under Windows, Mac OS-X and Linux.
+
+Just clone the Rotorhazard github source files onto the server computer and run the server code as a Python module (eg python -m server.server).
 
 ## What other optional Hardware can RotorHazard use ?
+
+RotorHazard has the ability to connect to a wide range of optional Hardware add-ons, including LEDs, Audio etc. The setup is configured in the config.json file in the Rotorhazard server's code folder.
+
+Interfaces and Plugins can be developed, for example for Drop gates and similar starting gate latches, or for Video Streams / OBS.
 
 ## What RF Shielding is necessary for the Nodes ?
 
