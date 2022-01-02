@@ -2,7 +2,7 @@
 
 # FAQs (Frequently Asked Questions)
 
-## What is RotorHazard
+## What is RotorHazard ?
 
 Open-source FPV drone race timing software and hardware design, which provides a multi-node radio frequency race timing system for FPV drone racing with event management and many other facilities.
 
