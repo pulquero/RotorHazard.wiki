@@ -75,39 +75,6 @@ Also, the Node Box/Boxes can be lined with metal foil on all sides apart from th
 Designs for Horn-shaped housings are also possible, also lined with metal foil.
 
 
-# Resources
-
-## Quick start
-
-To install/upgrade:
-```
-./install.sh
-```
-(Written for Raspberry Pi. Can take a long time if your system is out-of-date).
-
-To run the server:
-```
-cd src
-python3 -m server.server
-```
-
-To run the scanner tool:
-```
-cd src
-python3 -m tools.scanner COM3
-```
-
-To run the RSSI dump tool:
-```
-cd src
-python3 -m tools.rssi_dump COM3 5890
-```
-
-To run the tests:
-```
-cd src
-python3 -m unittest discover
-```
 
 ## Documentation
 
