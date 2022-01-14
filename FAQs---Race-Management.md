@@ -2,7 +2,7 @@
 
 Under Settings, Event, enter the URL of the organisation's event page in the URL box provided.
 
-### For an ifpv event page:
+### For an iFPV event page:
 
 Enter the url for that Event and add /data at the end, for example:
 https://league.ifpv.co.uk/events/183/data
