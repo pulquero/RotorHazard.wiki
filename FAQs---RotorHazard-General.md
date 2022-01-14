@@ -54,7 +54,7 @@ RotorHazard provides several PCB designs which users can get printed (eg by JCL-
 
 The RotorHazard server runs on Python code. Any computer that can run Python with the libraries and dependencies will work. The most popular configuration is for the RotorHazard server to run on a Raspberry Pi 3, although Pi 4 and Pi Zeros are acceptable as server host devices. Equally, the RotorHazard server code can run on a Laptop/Desktop, under Windows, Mac OS-X and Linux.
 
-Just clone the Rotorhazard github source files onto the server computer and run the server code as a Python module (eg python -m server.server).
+Just clone the Rotorhazard github source files onto the server computer, complete the installation process (especially bash install.sh) and run the server code as a Python module (eg python -m rh.server).
 
 ## What other optional Hardware can RotorHazard use ?
 
