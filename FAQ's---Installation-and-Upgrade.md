@@ -1,7 +1,52 @@
-## Installation / Upgrade
+## Installation
 
-To install RotorHazard on a new system, see the instructions in [Software Setup.md](/pulquero/RotorHazard/blob/BetaHazard/doc/Software%20Setup.md)
+To install RotorHazard on a new system, see the Quick Start instructions below, or in [Software Setup.md](/pulquero/RotorHazard/blob/BetaHazard/doc/Software%20Setup.md)
 
+## Quick start
+
+To install/upgrade:
+```
+./install.sh
+```
+(Can take a long time if your system is out-of-date).
+
+To run the server:
+```
+cd src
+python3 -m rh.server
+```
+
+To run the scanner tool:
+```
+cd src
+python3 -m rh.tools.scanner COM3
+```
+
+To run the RSSI dump tool:
+```
+cd src
+python3 -m rh.tools.rssi_dump COM3 5890
+```
+
+To run the tests:
+```
+cd src
+python3 -m unittest discover
+```
+
+## Node tuning/calibration
+
+In the Settings page:
+ - turn-off AI calibration,
+ - turn-on auto-calibration,
+ - turn-off adaptive calibration.
+
+Run a race, marshal the laps so they are correct,
+hit Commit Changes.
+The enter/exit levels should now have been adjusted.
+
+
+##Update
 Use the commands below to update an existing RotorHazard installation to this version. (Before updating, any currently-running RotorHazard server should be stopped.)
 
 cd ~<br>
