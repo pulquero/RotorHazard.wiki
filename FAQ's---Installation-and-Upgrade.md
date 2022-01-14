@@ -1,4 +1,4 @@
-##Installation / Upgrade
+# Installation / Upgrade
 
 To install RotorHazard on a new system, see the instructions in [Software Setup.md](/pulquero/RotorHazard/blob/BetaHazard/doc/Software%20Setup.md)
 
