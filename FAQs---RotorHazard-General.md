@@ -42,7 +42,7 @@ The node manager (MPU board) listens on a specified frequency on the nodes (VRXs
 
 There are various options for interfacing the node-manager with the RotorHazard server and ancillary Hardware (LEDs, Audio etc), such as I2C, Serial Bus, USB, Ethernet, Bluetooth etc.
 
-## PCB options - what option are available for the nodes and node manager in RotorHazard ?
+## PCB options - what options are available for the nodes and node manager in RotorHazard ?
 RotorHazard provides several PCB designs which users can get printed (eg by JCL-PCB, PCBWay etc), or purchase ready-printed (eg on eBay). Currently, the list includes:
 - 4-way Arduino Nano & Raspberry Pi (two combined make a 8-node system)
 - 6-way STM32
