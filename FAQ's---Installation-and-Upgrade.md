@@ -25,5 +25,7 @@ sudo pip install --upgrade --no-cache-dir -r requirements.txt<br>
 (Note: if using non-Pi server, then use this command instead <br>
        sudo pip install --upgrade --no-cache-dir -r reqsNonPi.txt)
 
-#RotorHazard Node Code
-Upgrade Node code as necessary (see the /src/node folder). You need an IDE software like Arduino IDE or PlatformIO to compile and upload the firmware. At present, RH-OTA doesn't work with this Pulquero fork.
+## RotorHazard Node Code
+Upgrade Node code as necessary (see the /src/node folder). <br>
+You need an IDE software like Arduino IDE or PlatformIO to compile and upload the firmware. <br>
+At present, RH-OTA doesn't work with this Pulquero fork.
