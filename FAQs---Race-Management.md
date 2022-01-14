@@ -6,7 +6,8 @@ For an ifpv event page, enter the url for that Event and add /data at the end, f
 https://league.ifpv.co.uk/events/183/data
 
 For a MultiGP event page, 
-Before running the RotorHazard server, you need to first make sure to add a line "MULTIGP_API_KEY": "myapikey", to the GENERAL section in the config.json on the RotorHazard server's "src" folder. (don't forget the comma at the end of the line) 
+Before running the RotorHazard server, you need to first make sure to add a line "MULTIGP_API_KEY": "myapikey", to the GENERAL section in the config.json on the RotorHazard server's "src" folder. (don't forget the comma at the end of the line)
+
 Then startup the RotorHazard server and enter the url for that Event in the Settings, for example:
 https://www.multigp.com/mgp/multigpwebservice/race/view?id=20464
 
