@@ -5,7 +5,7 @@ To install RotorHazard on a new system, see the instructions in [Software Setup.
 Use the commands below to update an existing RotorHazard installation to this version. (Before updating, any currently-running RotorHazard server should be stopped.)
 
 cd ~
-wget https://codeload.github.com/Pulquero/RotorHazard/zip/BetaHazard -O temp.zip<p>
+wget https://codeload.github.com/Pulquero/RotorHazard/zip/BetaHazard -O temp.zip<br>
 unzip temp.zip
 mv RotorHazard RotorHazard.old
 mv RotorHazard-BetaHazard RotorHazard
