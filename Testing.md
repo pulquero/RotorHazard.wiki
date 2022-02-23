@@ -16,11 +16,9 @@ PCB/Node Manager - ESP gate node
 
 Livetime integration
 
-Main Server - Pi, Windows, Mac, Linux
+Primary Server - Pi, Windows, Mac, Linux
 
-Mirror Server - Pi, Windows, Mac, Linux
-
-Slave Server - Pi, Windows, Mac, Linux
+Secondary (Split/Mirror) Server - Pi, Windows, Mac, Linux
 
 Sensors - INA219
 Sensors - BME280
