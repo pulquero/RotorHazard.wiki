@@ -1,5 +1,7 @@
 Here's a list for testing hardware and software (to be tidied up!):
 
+# Hardware
+
 PCB/Node Manager - Arduino Nano
 
 PCB/Node Manager - STM32 4/8-way
