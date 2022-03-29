@@ -2,6 +2,9 @@ Here's a list for testing hardware and software (to be tidied up!):
 
 # Hardware
 
+RX58080 - Here's a useful App for testing (reading) the RX5808 module, by reading the internal registers
+https://github.com/VladLesnov/Testing-RX5808-module
+
 PCB/Node Manager - Arduino Nano
 
 PCB/Node Manager - STM32 4/8-way
