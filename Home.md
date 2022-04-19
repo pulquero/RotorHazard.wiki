@@ -1,1 +1,3 @@
 Welcome to the RotorHazard wiki!
+
+Click on a Page in the right-hand menu ...
