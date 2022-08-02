@@ -4,6 +4,8 @@ To install RotorHazard on a new system, see the Quick Start instructions below, 
 
 ## Quick start
 
+Download the Source Code zip file from the Releases Page (https://github.com/pulquero/RotorHazard/releases)
+
 To install/upgrade:
 ```
 ./install.sh
