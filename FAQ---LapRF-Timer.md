@@ -1,4 +1,4 @@
-To use LapRF8, the main thing is to add the IP address to config.json, with the lines (the comma is important, as it's in the middle of the json list):
+To use LapRF8, the main thing is to add (or edit) the LapRF IP address to your config.json file.
 
 "LAPRF": {
 "ADDRESS": "xxx.xxx.xxx.xxx"
