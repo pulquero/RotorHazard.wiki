@@ -2,6 +2,8 @@ NOTE: Before running the server, make sure this line is run ...
 <br>
 **export RH_INTERFACE=LapRF**
 
+If you need to go back to RH timers instead, then use **export RH_INTERFACE=RH**
+
 NOTE: To use LapRF8, the main thing is to add (or edit) the LapRF IP address to your config.json file.
 
 "LAPRF": {
