@@ -49,9 +49,13 @@ RotorHazard provides several PCB designs which users can get printed (eg by JCL-
 - 4-way STM32 (two combined make a 8-node system)
 
 ## What is the Node Manager firmware for RotorHazard ?
-A node is a VRX receiver (RX5808 module)
+The Node Manager firmware can be found in the repository folder src/nodes.
 
-A node manager is an MPU board that monitors one or more nodes. Typically a Node Manager is an Arduino Nano board or and STM32 BPill board, but other options are available, including ESP32 and LapRF.
+The firmware will run on a range of MPU platforms, including Arduino Nano, STM32 BPill and ESP32.
+
+The firmware is designed to be compiled using an IDE, such as Arduino IDE or PlatformIO (Visual Studio Code).
+
+The firmware needs to be uploaded to the node managers (eg Arduino Nano, STM BPill etc), using the IDE normally.
 
 ## What is the RotorHazard Server ?
 
