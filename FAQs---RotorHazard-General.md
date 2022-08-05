@@ -44,11 +44,13 @@ There are various options for interfacing the node-manager with the RotorHazard 
 
 ## PCB options - what options are available for the nodes and node manager in RotorHazard ?
 RotorHazard provides several PCB designs which users can get printed (eg by JCL-PCB, PCBWay etc), or purchase ready-printed (eg on eBay). Currently, the list includes:
-- 4-way Arduino Nano & Raspberry Pi (two combined make a 8-node system)
+- 4-way Arduino Nano (two combined make a 8-node system)
 - 6-way STM32
 - 4-way STM32 (two combined make a 8-node system)
 
 ## What is the Node Manager firmware for RotorHazard ?
+A node is a VRX receiver (RX5808 module)
+A node manager is an MPU board that monitors one or more nodes. Typically a Node Manager is an Arduino Nano board or and STM32 BPill board, but other options are available, including ESP32 and LapRF.
 
 ## What is the RotorHazard Server ?
 
