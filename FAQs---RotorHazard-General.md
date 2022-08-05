@@ -50,6 +50,7 @@ RotorHazard provides several PCB designs which users can get printed (eg by JCL-
 
 ## What is the Node Manager firmware for RotorHazard ?
 A node is a VRX receiver (RX5808 module)
+
 A node manager is an MPU board that monitors one or more nodes. Typically a Node Manager is an Arduino Nano board or and STM32 BPill board, but other options are available, including ESP32 and LapRF.
 
 ## What is the RotorHazard Server ?
